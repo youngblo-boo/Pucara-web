@@ -1,0 +1,50 @@
+[
+  {
+    "fecha": "2026-08-18",
+    "titulo": "Abren las inscripciones para 1er año 2027",
+    "categoria": "Institucional",
+    "texto": "Ya podés reservar la vacante de tu hijo/a para el ciclo lectivo 2027. Las entrevistas se coordinan por Secretaría, de lunes a viernes de 8 a 13 h.",
+    "imagen": "",
+    "destacado": "si"
+  },
+  {
+    "fecha": "2026-08-10",
+    "titulo": "Feria de Ciencias Naturales 2026",
+    "categoria": "Evento",
+    "texto": "Los cursos de 4to y 5to año presentaron sus proyectos de investigación en el patio central. Agradecemos a las familias que se acercaron a acompañar.",
+    "imagen": "",
+    "destacado": "no"
+  },
+  {
+    "fecha": "2026-08-03",
+    "titulo": "Suspensión de clases por paro de transporte",
+    "categoria": "Aviso",
+    "texto": "El jueves 6/8 no habrá actividad presencial por el paro de colectivos anunciado en la zona. Las tareas se enviarán por el classroom de cada materia.",
+    "imagen": "",
+    "destacado": "no"
+  },
+  {
+    "fecha": "2026-07-22",
+    "titulo": "Receso de invierno: reinicio de clases",
+    "categoria": "Aviso",
+    "texto": "Las clases se retoman el lunes 3 de agosto en el horario habitual. Recordamos revisar la lista de útiles para el segundo cuatrimestre.",
+    "imagen": "",
+    "destacado": "no"
+  },
+  {
+    "fecha": "2026-07-05",
+    "titulo": "Egresados 2025 visitaron el instituto",
+    "categoria": "Institucional",
+    "texto": "Ex alumnos que hoy cursan carreras vinculadas a las ciencias naturales compartieron su experiencia con los estudiantes de 6to año.",
+    "imagen": "",
+    "destacado": "no"
+  },
+  {
+    "fecha": "2026-06-14",
+    "titulo": "Jornada solidaria de invierno",
+    "categoria": "Evento",
+    "texto": "Entre todos los cursos se juntó ropa de abrigo y alimentos no perecederos para instituciones del barrio. Gracias por la generosidad de siempre.",
+    "imagen": "",
+    "destacado": "no"
+  }
+]

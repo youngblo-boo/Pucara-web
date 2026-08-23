@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Novedades — Instituto Pucará</title>
+<meta name="description" content="Avisos, eventos y novedades institucionales del Instituto Pucará, Trujuí, Moreno.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Public+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <path d="M4 32 L12 32 L12 24 L18 24 L18 16 L22 16 L22 8 L28 8 L28 24 L36 24 L36 32" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-text">Instituto Pucará<small>Nivel Secundario · DIPREGEP 4520</small></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="siteNav" aria-label="Abrir menú">
+      <span></span>
+    </button>
+    <nav class="nav" id="siteNav" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="historia.html">Historia</a>
+      <a href="novedades.html" aria-current="page">Novedades</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="contacto.html#inscripciones" class="nav-cta">Inscripciones</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow on-dark">Comunidad educativa</p>
+      <h1>Novedades</h1>
+      <p>Avisos, eventos y novedades institucionales. Esta sección la actualizan directivos y docentes desde una planilla — sin tocar código. Ver <a href="#como-actualizar" style="color:#D8B564">cómo hacerlo</a>.</p>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+      <div class="filters" role="group" aria-label="Filtrar novedades por tipo">
+        <button class="filter-btn" data-filter="todas" aria-pressed="true">Todas</button>
+        <button class="filter-btn" data-filter="evento" aria-pressed="false">Eventos</button>
+        <button class="filter-btn" data-filter="aviso" aria-pressed="false">Avisos</button>
+        <button class="filter-btn" data-filter="institucional" aria-pressed="false">Institucional</button>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <div class="news-skeleton"></div>
+        <div class="news-skeleton"></div>
+        <div class="news-skeleton"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-panel" id="como-actualizar">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Para directivos y docentes</p>
+        <h2>Cómo publicar una novedad</h2>
+        <p>Esta sección se carga automáticamente desde una planilla de Google Sheets. No hace falta saber programar: alcanza con agregar una fila.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>1. Abrir la planilla</h3>
+          <p>Pedile a quien administra el sitio el enlace de edición de la Google Sheet "Novedades Instituto Pucará".</p>
+        </div>
+        <div class="card">
+          <h3>2. Completar una fila</h3>
+          <p>Fecha (AAAA-MM-DD), título, categoría (Evento / Aviso / Institucional), texto breve y, opcional, un enlace a una imagen.</p>
+        </div>
+        <div class="card">
+          <h3>3. Guardar</h3>
+          <p>Google Sheets guarda solo. La novedad aparece en el sitio en un par de minutos, sin publicar nada más.</p>
+        </div>
+      </div>
+      <p class="form-note" style="margin-top:24px">Instrucciones completas para dejar esto configurado por primera vez: ver <strong>README.md</strong> en la carpeta del sitio.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true" width="30" height="30">
+            <path d="M4 32 L12 32 L12 24 L18 24 L18 16 L22 16 L22 8 L28 8 L28 24 L36 24 L36 32" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+          </svg>
+          <span>Instituto Pucará</span>
+        </div>
+        <p style="max-width:34ch">Nivel Secundario, DIPREGEP 4520. Trujuí, Moreno, Buenos Aires. Institución de gestión privada y formación laica.</p>
+        <div class="social-row">
+          <a href="#" data-cfg-href="INSTAGRAM_URL" target="_blank" rel="noopener" aria-label="Instagram del Instituto Pucará">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="historia.html">Historia</a></li>
+          <li><a href="novedades.html">Novedades</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li>R. Gutiérrez esq. Puccini,<br>Cruce Castelar, Trujuí, Moreno</li>
+          <li>0237 481-9473</li>
+          <li><a href="mailto:info@institutopucara.edu.ar">info@institutopucara.edu.ar <span style="opacity:.7">[COMPLETAR]</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Instituto Pucará</span>
+      <span>Sitio institucional — contenido a cargo de la Dirección</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/novedades.js"></script>
+</body>
+</html>
